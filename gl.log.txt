@@ -1,0 +1,54 @@
+Root My Android
+time: Fri Dec 11 09:57:16 GMT+03:00 2026
+model: Infinix X6525
+android: 13
+firmware: X6525-F069CFIGcGfGi-TGo-RU-250909V236
+kernel: 5.4.210-android12-9-667269-g856cdf2f247e-ab219
+
+found ko_target: /vendor/lib64/libbinderdebug.so
+=== setup ===
+encap port: 40963
+spi: 0x22dc68bb
+ksud staged to: /data/user_de/0/rmi.x/ksud
+
+=== exploit ===
+unsupported kernel 5.4 android 12
+***FAILED***: failed to patch files
+
+=== cleanup ===
+* cache dropped: /apex/com.android.runtime/bin/crash_dump64
+
+=== exploit failed: Смотрите подробности ниже ===
+
+result code: 3
+dfm0: false
+dfm1: false
+
+--- app logcat (latest 1000 lines) ---
+--------- beginning of system
+12-11 09:57:13.562  3234  3234 D TranClassInfo: instance successfully. com.transsion.hubcore.graphics.TranGraphicImpl@552baf from com.transsion.hubcore.graphics.ITranGraphic
+12-11 09:57:13.716  3234  3234 D TranClassInfo: instance successfully. com.transsion.hubcore.app.TranActivityImpl@1b560a2 from com.transsion.hubcore.app.ITranActivity
+12-11 09:57:13.716  3234  3234 D TranActivityAppturboImpl: attach
+12-11 09:57:13.742  3234  3234 D TranClassInfo: instance successfully. com.transsion.hubcore.view.TranViewImpl@26e13ab from com.transsion.hubcore.view.ITranView
+12-11 09:57:13.942  3234  3234 D TranClassInfo: instance successfully. com.transsion.hubcore.internal.TranInternalViewImpl@c327485 from com.transsion.hubcore.internal.ITranInternalView
+12-11 09:57:13.994  3234  3234 D TranActivityAppturboImpl: onResumeHork
+--------- beginning of main
+12-11 09:57:16.294  3234  3362 D nativeloader: Load /data/app/~~BY_KFyMRrWnpSRFWI5S7TQ==/rmi.x-6ERxej5hC8gWRF-YHs_oCw==/lib/arm64/libexp.so using class loader ns clns-4 (caller=/data/app/~~BY_KFyMRrWnpSRFWI5S7TQ==/rmi.x-6ERxej5hC8gWRF-YHs_oCw==/base.apk): ok
+12-11 09:57:16.298  3234  3362 I dfroot  : found ko_target: /vendor/lib64/libbinderdebug.so
+12-11 09:57:16.298  3234  3362 I dfroot  : === setup ===
+12-11 09:57:16.312  3234  3362 I dfroot  : encap port: 40963
+12-11 09:57:16.326  3234  3362 I dfroot  : spi: 0x22dc68bb
+12-11 09:57:16.328  3234  3362 D TrafficStats: tagSocket(133) with statsTag=0xffffffff, statsUid=-1
+12-11 09:57:16.333  3234  3234 D TranClassInfo: instance successfully. com.transsion.hubcore.widget.TranOverScrollerImpl@8db9bd3 from com.transsion.hubcore.widget.ITranOverScroller
+12-11 09:57:16.334  3234  3234 D TranClassInfo: instance successfully. com.transsion.hubcore.flingmanager.TranFlingManagerImpl@72dd310 from com.transsion.hubcore.flingmanager.ITranFlingManager
+12-11 09:57:16.334  3234  3234 D TranFlingManagerImpl: onOverScrollerFinish()
+12-11 09:57:16.376  3234  3362 D IpSecTransform: Added Transform with Id 3
+12-11 09:57:16.524  3234  3362 I dfroot  : ksud staged to: /data/user_de/0/rmi.x/ksud
+12-11 09:57:16.527  3234  3362 I dfroot  : 
+12-11 09:57:16.527  3234  3362 I dfroot  : === exploit ===
+12-11 09:57:16.527  3234  3362 I dfroot  : unsupported kernel 5.4 android 12
+12-11 09:57:16.527  3234  3362 I dfroot  : ***FAILED***: failed to patch files
+12-11 09:57:16.527  3234  3362 I dfroot  : === cleanup ===
+12-11 09:57:16.527  3234  3362 I dfroot  : * cache dropped: /apex/com.android.runtime/bin/crash_dump64
+12-11 09:57:16.528  3234  3362 D IpSecTransform: Removing Transform with Id 3
+12-11 09:57:16.556  3234  3362 I dfroot  : === exploit failed: Смотрите подробности ниже ===
